@@ -17,18 +17,13 @@ Program berbasis CLI/TUI untuk mengunduh karya Pixiv di Termux dan Linux. Progra
 ## Pemasangan (Termux)
 
 ```bash
-git clone https://github.com/RedxzSensei/Pixiv-CLI-.git
+git clone https://github.com/RedxzSensei/pixiv-cli.git
+cd pixiv-cli
 bash install.sh
 pixiv
 ```
 
 Skrip pemasangan menyalin program ke `$PREFIX/bin/pixiv` (`/data/data/com.termux/files/usr/bin/pixiv` di Termux). Tidak ada paket tambahan yang perlu dipasang melalui pip.
-
-Alternatif tanpa instalasi:
-
-```bash
-python3 /storage/emulated/0/ssweb/pixiv.py
-```
 
 ## Mengaktifkan akses R18 / masuk ke Pixiv
 
