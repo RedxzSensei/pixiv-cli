@@ -17,7 +17,7 @@ Program berbasis CLI/TUI untuk mengunduh karya Pixiv di Termux dan Linux. Progra
 ## Pemasangan (Termux)
 
 ```bash
-https://github.com/RedxzSensei/Pixiv-CLI-.git
+git clone https://github.com/RedxzSensei/Pixiv-CLI-.git
 bash install.sh
 pixiv
 ```
